@@ -2,6 +2,12 @@
 
 An end-to-end machine learning system for proactively identifying active e-commerce orders that are at risk of missing their promised delivery date.
 
+## Live Application
+
+Explore the deployed Streamlit application:
+
+[Launch Dynamic Delivery Delay & SLA Risk Prediction](https://dynamic-delivery-sla-risk.streamlit.app)
+
 ## Business problem
 
 Delivery teams usually learn about an SLA breach after the promised date has already been missed. This project reframes the problem as an operational risk-ranking task:
@@ -21,6 +27,20 @@ The system estimates an SLA-breach probability for an order using only informati
 - Logistic Regression and XGBoost comparison using imbalance-aware metrics.
 - Business-oriented ranking metric: percentage of eventual SLA breaches captured in the highest-risk 10% of snapshots.
 - Streamlit application with an operations dashboard, risk monitor, individual predictor and model-performance view.
+
+## Application Preview
+
+### Operations Dashboard
+
+![Operations Dashboard](assets/operations_dashboard.png)
+
+### SLA Risk Monitor
+
+![SLA Risk Monitor](assets/sla_risk_monitor.png)
+
+### Individual Risk Predictor
+
+![Individual Risk Predictor](assets/individual_risk_predictor.png)
 
 ## Dataset
 
