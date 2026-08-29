@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Raw and intermediate data are reproducible and intentionally excluded.
+data/raw/*.csv
+data/processed/order_level_features.csv
+data/processed/dynamic_snapshots.csv

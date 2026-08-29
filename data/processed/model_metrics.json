@@ -1,0 +1,126 @@
+{
+  "model_name": "Logistic Regression",
+  "threshold": 0.62,
+  "features": [
+    "customer_state",
+    "primary_seller_state",
+    "primary_category",
+    "primary_payment_type",
+    "current_stage",
+    "purchase_weekday",
+    "item_count",
+    "product_count",
+    "seller_count",
+    "total_price",
+    "total_freight",
+    "avg_item_price",
+    "total_weight_g",
+    "avg_weight_g",
+    "avg_volume_cm3",
+    "total_payment_value",
+    "max_installments",
+    "payment_methods",
+    "route_distance_km",
+    "same_state",
+    "freight_to_price_ratio",
+    "purchase_hour",
+    "purchase_month",
+    "weekend_purchase",
+    "promised_window_days",
+    "shipping_limit_days",
+    "days_since_purchase",
+    "days_until_sla",
+    "approved_by_snapshot",
+    "carrier_handoff_by_snapshot",
+    "days_since_carrier_handoff",
+    "days_until_shipping_limit",
+    "shipping_limit_missed"
+  ],
+  "train_orders": 66424,
+  "validation_orders": 14233,
+  "test_orders": 14234,
+  "train_snapshots": 166089,
+  "validation_snapshots": 32365,
+  "test_snapshots": 29088,
+  "validation_comparison": {
+    "Logistic Regression": {
+      "roc_auc": 0.8102,
+      "pr_auc": 0.2623,
+      "precision": 0.174,
+      "recall": 0.7509,
+      "f1": 0.2825,
+      "top_10pct_capture": 0.3791,
+      "confusion_matrix": [
+        [
+          21756,
+          8285
+        ],
+        [
+          579,
+          1745
+        ]
+      ]
+    },
+    "XGBoost": {
+      "roc_auc": 0.7904,
+      "pr_auc": 0.2586,
+      "precision": 0.2456,
+      "recall": 0.3916,
+      "f1": 0.3019,
+      "top_10pct_capture": 0.3614,
+      "confusion_matrix": [
+        [
+          27246,
+          2795
+        ],
+        [
+          1414,
+          910
+        ]
+      ]
+    }
+  },
+  "test_metrics": {
+    "roc_auc": 0.7882,
+    "pr_auc": 0.2544,
+    "precision": 0.1659,
+    "recall": 0.6943,
+    "f1": 0.2678,
+    "top_10pct_capture": 0.3525,
+    "confusion_matrix": [
+      [
+        19864,
+        7170
+      ],
+      [
+        628,
+        1426
+      ]
+    ]
+  },
+  "late_rate_train": 0.1094,
+  "late_rate_test": 0.0706,
+  "split_dates": {
+    "train_end": "2018-04-13 17:38:03",
+    "validation_end": "2018-06-20 07:41:39.500000"
+  },
+  "threshold_strategy": "Validation-set F1 maximization",
+  "validation_selected_threshold_metrics": {
+    "roc_auc": 0.8102,
+    "pr_auc": 0.2623,
+    "precision": 0.2318,
+    "recall": 0.5211,
+    "f1": 0.3208,
+    "top_10pct_capture": 0.3791,
+    "confusion_matrix": [
+      [
+        26027,
+        4014
+      ],
+      [
+        1113,
+        1211
+      ]
+    ]
+  }
+}
